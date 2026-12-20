@@ -1,0 +1,126 @@
+{
+  "model_type": "structured_lognormal_utility_router",
+  "configurations": [
+    "C0",
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "global_cost_scale_median_usd": 0.056884,
+  "tracks": {
+    "hle": {
+      "feature_names": [
+        "log_plan_chars",
+        "log_plan_out_tokens",
+        "log_plan_reasoning_tokens",
+        "neg_is_multiple_choice",
+        "log_plan_steps"
+      ],
+      "feature_mean": [
+        7.600643,
+        6.763431,
+        5.92318,
+        -0.16,
+        2.325855
+      ],
+      "feature_std": [
+        0.43729,
+        0.432704,
+        0.476536,
+        0.366606,
+        0.498896
+      ],
+      "pc1_weights": [
+        0.480729,
+        0.553366,
+        0.511266,
+        0.375472,
+        0.245588
+      ],
+      "quality_mean_by_config": {
+        "C0": 0.16,
+        "C1": 0.24,
+        "C2": 0.4,
+        "C3": 0.36
+      },
+      "log_exec_offset_by_config": {
+        "C0": -4.100098,
+        "C1": -3.559096,
+        "C2": -3.567949,
+        "C3": -3.067681
+      },
+      "log_exec_sigma2_by_config": {
+        "C0": 0.120157,
+        "C1": 0.261687,
+        "C2": 0.351972,
+        "C3": 0.230557
+      },
+      "shared_complexity_slope": 0.183054,
+      "shared_complexity_intercept": 0.0,
+      "loocv_ridge_alpha": 7.279
+    },
+    "appworld": {
+      "feature_names": [
+        "log_instruction_chars",
+        "log_plan_chars",
+        "log_plan_out_tokens",
+        "log_dag_nodes",
+        "log_dag_edges",
+        "log_dag_depth",
+        "log_accept_criteria",
+        "mentioned_apps_count"
+      ],
+      "feature_mean": [
+        5.517196,
+        7.117276,
+        7.38756,
+        1.948537,
+        1.961523,
+        1.780589,
+        3.223603,
+        1.32
+      ],
+      "feature_std": [
+        0.489273,
+        0.219456,
+        0.169307,
+        0.167977,
+        0.288212,
+        0.150239,
+        0.206895,
+        0.835225
+      ],
+      "pc1_weights": [
+        0.19596,
+        0.387159,
+        0.400506,
+        0.403687,
+        0.379344,
+        0.361309,
+        0.410411,
+        0.213204
+      ],
+      "quality_mean_by_config": {
+        "C0": 0.4,
+        "C1": 0.44,
+        "C2": 0.4,
+        "C3": 0.48
+      },
+      "log_exec_offset_by_config": {
+        "C0": -3.137766,
+        "C1": -2.960886,
+        "C2": -1.903181,
+        "C3": -1.801917
+      },
+      "log_exec_sigma2_by_config": {
+        "C0": 1.149712,
+        "C1": 0.502245,
+        "C2": 0.548665,
+        "C3": 0.279552
+      },
+      "shared_complexity_slope": 0.155774,
+      "shared_complexity_intercept": 0.0,
+      "loocv_ridge_alpha": 30.392
+    }
+  }
+}

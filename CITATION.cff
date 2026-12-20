@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it in your work."
+title: "Cost-Aware Routing for Multi-Agent Collaboration"
+authors:
+  - name: "Axiom-Cost-Aware-Agent-Routing contributors"
+repository-code: "https://github.com/stellar888999-arch/Axiom-Cost-Aware-Agent-Routing"
+type: software
+version: "1.0.0"
+license: MIT

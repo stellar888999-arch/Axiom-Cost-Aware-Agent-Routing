@@ -1,0 +1,8 @@
+appworld[mcp] @ git+https://github.com/StonyBrookNLP/appworld.git@42b5bcf3cd334fee33f0c37c02070a9f5807add5
+mcp==1.30.0
+# The pinned AppWorld commit wraps Pydantic's GenerateSchema.match_type.
+pydantic==2.12.5
+# Its API server passes the legacy embed keyword to FastAPI Path.
+fastapi==0.135.1
+starlette==0.52.1
+SQLAlchemy==2.0.48

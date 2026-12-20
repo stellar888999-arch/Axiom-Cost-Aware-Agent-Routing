@@ -1,0 +1,21 @@
+{
+  "cases": 32,
+  "failed": 31,
+  "restored": 7,
+  "distinct_recovered": 5,
+  "empty_failed": 28,
+  "empty_recovered": 5,
+  "group_exact_p": 0.0625,
+  "draft_exact_p": 0.015625,
+  "n_length": {
+    "C0": 17,
+    "C1": 16,
+    "C2": 10,
+    "C3": 11,
+    "R0": 0
+  },
+  "historical_reviewer_cost_nanodollars": 467854000,
+  "historical_correction_cost_nanodollars": 460635642,
+  "historical_intervention_cost_nanodollars": 928489642,
+  "unassisted_retry_cost_nanodollars": 595580154
+}
